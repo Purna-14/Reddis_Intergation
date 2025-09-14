@@ -20,4 +20,9 @@ public class CacheController {
     public Object get(@RequestParam String key) {
         return cacheService.get(key);
     }
+    @DeleteMapping("/delete")
+    public String delete(@RequestParam String key) {
+        cacheService.delete(key);
+        return "Deleted!";
+    }
 }
